@@ -1,0 +1,3 @@
+# start end word (seconds). Made from the recording, or guessed from the text until there is one.
+0.30 0.62 It
+0.66 1.30 works!

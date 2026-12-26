@@ -1,0 +1,4 @@
+# Title of the short
+# Source: where the story is from (book, article, archive), so it can be checked.
+# Lines that start with # are notes. Everything else is spoken, 90 words at most.
+It works!
